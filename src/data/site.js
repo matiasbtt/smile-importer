@@ -99,7 +99,7 @@ export const PRODUCTOS = [
     ref: 'E-05',
     nombre: 'Calentador de resina compuesta',
     categoria: 'Operatoria',
-    precio: 1350,
+    precio: 1250,
     stock: true,
     imagen: 'productos/e-05.webp',
     detalle:
@@ -210,17 +210,8 @@ export const PRODUCTOS = [
     categoria: 'Operatoria',
     precio: 2550,
     stock: null,
-    imagen: 'productos/e-16.webp',
-    detalle: 'Mango rosado y negro, con base negra. 1400 ciclos de polimerizado.',
-  },
-  {
-    ref: 'E-17',
-    nombre: 'Lámpara de fotopolimerización Normal',
-    categoria: 'Operatoria',
-    precio: 2250,
-    stock: null,
-    imagen: 'productos/e-17.webp',
-    detalle: 'Mango gris plateado, con base gris. 1200 ciclos de polimerizado.',
+    imagen: 'productos/e-16-negra.webp',
+    detalle: 'Mango negro con base plateada. 1400 ciclos de polimerizado.',
   },
   {
     ref: 'E-18',
@@ -263,12 +254,12 @@ export const PRODUCTOS = [
 export const COMBOS = [
   {
     ref: 'C-01',
-    nombre: 'Endomotor NICIDENT + localizador',
-    precio: 2650,
+    nombre: 'Endomotor NICIDENT + localizador RUITODENT',
+    precio: 2450,
     stock: null,
-    imagen: 'productos/c-01.webp',
-    componentes: ['E-14', 'E-18'],
-    detalle: 'Incluye 1 endomotor inalámbrico NICIDENT y 1 localizador de ápice independiente.',
+    imagen: 'productos/c-01-ruitodent.webp',
+    componentes: ['E-14', 'E-21'],
+    detalle: 'Incluye 1 endomotor inalámbrico NICIDENT y 1 localizador de ápice RUITODENT.',
   },
   {
     ref: 'C-02',
