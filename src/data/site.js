@@ -255,7 +255,7 @@ export const COMBOS = [
   {
     ref: 'C-01',
     nombre: 'Endomotor NICIDENT + localizador RUITODENT',
-    precio: 2450,
+    precio: 2550,
     stock: null,
     imagen: 'productos/c-01-ruitodent.webp',
     componentes: ['E-14', 'E-21'],
