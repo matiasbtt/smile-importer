@@ -249,6 +249,15 @@ export const PRODUCTOS = [
     imagen: 'productos/e-20-set-turbinas-maletin.webp',
     detalle: 'Set de piezas de mano odontológicas en maletín rígido, con interior de espuma y alojamientos individuales para organizar y transportar el instrumental.',
   },
+  {
+    ref: 'E-21',
+    nombre: 'Localizador de ápice RUITODENT',
+    categoria: 'Endodoncia',
+    precio: 1300,
+    stock: null,
+    imagen: 'productos/e-21-localizador-ruitodent.webp',
+    detalle: 'Localizador de ápice con pantalla, indicador de batería y control de sonido. Presentación en caja. Venta individual.',
+  },
 ];
 
 export const COMBOS = [
