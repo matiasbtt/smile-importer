@@ -78,7 +78,7 @@ export const PRODUCTOS = [
     ref: 'E-03',
     nombre: 'Colorímetro dental · escala clásica 16 tonos',
     categoria: 'Diagnóstico',
-    precio: 300,
+    precio: 250,
     stock: true,
     imagen: 'productos/e-03.webp',
     detalle:
